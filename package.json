@@ -1,0 +1,39 @@
+{
+  "name": "doc-ops",
+  "version": "1.0.0",
+  "description": "Privacy-first browser-based document operations tool - convert, merge, split, compress PDFs and images entirely locally",
+  "type": "module",
+  "keywords": [
+    "pdf",
+    "pdf-tools",
+    "image-to-pdf",
+    "merge-pdf",
+    "split-pdf",
+    "compress-pdf",
+    "pdf-converter",
+    "privacy",
+    "offline",
+    "vue3",
+    "vite"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "file-saver": "^2.0.5",
+    "jszip": "^3.10.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^5.4.530",
+    "pica": "^9.0.1",
+    "vue": "^3.4.15",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "vite": "^5.0.11"
+  }
+}
